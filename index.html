@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuecard — 会议里的提词卡</title>
+  <meta name="description" content="实时字幕和中文翻译；有人问你问题时，给出一句可以直接说出口的回答。Mac 版免费下载。">
+  <meta property="og:title" content="Cuecard — 会议里的提词卡">
+  <meta property="og:description" content="实时字幕和中文翻译；有人问你问题时，给出一句可以直接说出口的回答。">
+  <meta property="og:image" content="https://evanl666.github.io/cuecard-app/icon-256.png">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><img src="icon-256.png" alt="" width="28" height="28">Cuecard</a>
+    <a class="btn ghost" href="https://github.com/evanl666/cuecard-app/releases/latest/download/Cuecard.dmg">下载</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="copy">
+        <h1>被问到的那一刻，<br>答案已经在眼前。</h1>
+        <p class="lead">Cuecard 在会议里实时显示字幕和中文翻译。有人问你问题时，它根据你的资料、日程和最近在做的事，给出一句可以直接说出口的回答。</p>
+        <a class="btn primary" href="https://github.com/evanl666/cuecard-app/releases/latest/download/Cuecard.dmg">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.1 1.72-3.12 1.8-3.17-0.98-1.43-2.5-1.63-3.04-1.65-1.29-.13-2.52.76-3.18.76-.66 0-1.67-.74-2.75-.72-1.41.02-2.72.82-3.45 2.09-1.47 2.55-.38 6.32 1.06 8.39.7 1.01 1.53 2.15 2.62 2.11 1.05-.04 1.45-.68 2.72-.68s1.63.68 2.74.66c1.13-.02 1.85-1.03 2.54-2.05.8-1.17 1.13-2.31 1.15-2.37-.03-.01-2.2-.84-2.21-3.37zM14.29 6.42c.58-.7.97-1.68.86-2.65-.83.03-1.84.55-2.44 1.25-.53.62-1 1.61-.88 2.56.93.07 1.88-.47 2.46-1.16z"/></svg>
+          下载 Mac 版
+        </a>
+        <p class="meta"><span id="version">版本 0.2.16</span> · 免费 · Apple 芯片 · macOS 26 或更新</p>
+      </div>
+
+      <div class="card" aria-hidden="true">
+        <div class="card-top"><span class="live"></span>正在听 · 线上会议</div>
+        <div class="line"><span class="who">对方</span>What's the timeline for the pilot launch?</div>
+        <div class="line zh">试点什么时候上线？</div>
+        <div class="answer">
+          <div class="label">建议回答</div>
+          <p>We're targeting November 20. We moved it by a week for the security review.</p>
+          <div class="src">依据：你在 11 月 11 日的会议里说过</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>实时字幕与翻译</h3>
+        <p>对方说的每句话实时变成字幕，并翻译成中文。语音识别在你的 Mac 上完成。</p>
+      </article>
+      <article>
+        <h3>被问到就有答案</h3>
+        <p>听出是在问你时，马上给出一句完整、得体的回答。资料里没有的数字和日期，不会替你编。</p>
+      </article>
+      <article>
+        <h3>越用越懂你</h3>
+        <p>从日历、提醒事项、最近的文档和你的提交里了解你在忙什么。每个来源单独开启，关掉即删除。</p>
+      </article>
+    </section>
+
+    <section class="pair">
+      <article>
+        <h3>用你自己的大脑</h3>
+        <p>GitHub Copilot、Gemini、Codex、Claude，或者在本机运行的模型，每个都可以单独选择模型。需要最新信息时，可以联网搜索。</p>
+      </article>
+      <article>
+        <h3>只属于你</h3>
+        <p>音频不落盘、不上传；记忆存在你的 Mac 上，随时可以查看和清空。浮窗不参与屏幕共享。</p>
+      </article>
+    </section>
+
+    <section class="steps">
+      <h2>三步开始</h2>
+      <ol>
+        <li><b>下载</b><span>打开 Cuecard.dmg</span></li>
+        <li><b>拖进「应用程序」</b><span>有新版本时会提醒你一键更新</span></li>
+        <li><b>按引导授权</b><span>麦克风、系统录音和语音识别</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Cuecard · MIT License</span>
+    <span>Python 版：<code>pip install cuecard</code></span>
+  </footer>
+</body>
+</html>
