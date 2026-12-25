@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.3.1</title>
+      <pubDate>Fri, 25 Dec 2026 14:52:32 -0800</pubDate>
+      <sparkle:version>0.3.1</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>Cuecard 改名为 Talkwing</b>（说话僚机）。功能、设置、声纹、资料和权限都不变，更新后照常使用。</li>
+<li>应用、菜单、通知、权限说明和分享卡都换成了新名字；免费的托管大脑现在叫 Talkwing 云。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.3.1/Talkwing.dmg" sparkle:edSignature="1cT7mZWE3SPSZ+DVBndlTT5d3SKLZKoMcC6Gp26wY6BHMz+VZNY6+wg5AQLQSNTXwh1DK/6S59IR7e94DaPoDQ==" length="79588021" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Cuecard 0.3.0</title>
       <pubDate>Fri, 25 Dec 2026 13:32:23 -0800</pubDate>
       <sparkle:version>0.3.0</sparkle:version>
