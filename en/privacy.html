@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — Talkwing</title>
+  <meta name="description" content="Talkwing's privacy policy: what stays on your device, what leaves it, and where it goes.">
+  <link rel="alternate" hreflang="zh-Hans" href="https://evanl666.github.io/cuecard-app/privacy.html">
+  <link rel="icon" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><img src="../icon-256.png" alt="" width="28" height="28">Talkwing</a>
+    <span class="navr">
+      <a class="lang" href="../privacy.html" hreflang="zh-Hans">中文</a>
+      <a class="btn ghost" href="https://github.com/evanl666/cuecard-app/releases/latest/download/Talkwing.dmg">Download</a>
+    </span>
+  </header>
+
+<main class="doc">
+  <h1>Privacy policy</h1>
+  <p class="updated">Updated December 25, 2026</p>
+
+  <p>Talkwing keeps as much as it can on your device. Here is what stays, what leaves, and where it goes. If this page and the Chinese version differ, the Chinese version applies.</p>
+
+  <h2>What stays on your device</h2>
+  <ul>
+    <li><b>Sound</b>: microphone and meeting audio are processed in memory only, never written to disk or uploaded. Speech recognition uses the on-device recognizer built into macOS and iOS.</li>
+    <li><b>Translation</b>: by default, the on-device translation built into macOS and iOS.</li>
+    <li><b>Voiceprint</b>: used to tell who is speaking; stored only on your device.</li>
+    <li><b>Memory and meeting records</b>: your profile, captions, and the facts and phrasings it learns are stored locally. You can view and clear them in Settings.</li>
+    <li><b>Calendar, reminders, documents</b>: read only when you turn the matching source on, stored locally, and deleted when you turn it off.</li>
+  </ul>
+
+  <h2>What leaves your device</h2>
+  <p>When someone asks you a question and Talkwing writes a suggested reply, it sends this text to the "brain" you picked: the captions of the last few lines, a few memory items related to the question, and the name and role you entered. The same happens when it prepares a recap after a meeting. Audio is never sent.</p>
+  <table>
+    <tr><th>Your brain</th><th>Where the text goes</th></tr>
+    <tr><td>Talkwing Cloud (default)</td><td>Through our server to the Google Gemini API. Our server does not store or log this text.</td></tr>
+    <tr><td>Your own Gemini key</td><td>Straight to Google, under the terms between you and Google.</td></tr>
+    <tr><td>GitHub Copilot, Codex, Claude</td><td>To that service through your own account, under your terms with them.</td></tr>
+    <tr><td>Local model</td><td>Never leaves your Mac.</td></tr>
+  </table>
+  <p>A line is sent to the brain for translation only when your device has no on-device language pack for it. With web search on, the search question goes to the search service.</p>
+
+  <h2>What Talkwing Cloud keeps</h2>
+  <ul>
+    <li><b>An anonymous device ID</b>: made on first use and stored on your device. It contains no name, email or hardware details.</li>
+    <li><b>Daily usage counts</b>: used for the free allowance; kept 30 days.</li>
+    <li><b>Feature counts</b>: the iPhone app counts how often a few steps are used (starting a meeting, opening a recap, finishing a review, making a weekly report): step names and counts only, no text or meeting content; kept 30 days.</li>
+    <li><b>A one-way digest of your network address</b>: used only to limit new device sign-ups per network per day; kept 30 days and cannot be turned back into the address.</li>
+    <li><b>Invite codes</b>: which anonymous device an invite code belongs to and which device used it, to give invite rewards and make sure each Mac uses one only once. Deleted when the reward expires.</li>
+  </ul>
+  <p>When you start a meeting, the Mac tells Talkwing Cloud once that it is "in use today" (the anonymous ID only, no content), so we can count daily active Macs.</p>
+  <p>Talkwing Cloud does not store conversations or replies, and does no advertising or profiling. The server is hosted on Microsoft Azure (United States).</p>
+
+  <h2>What there isn't</h2>
+  <p>No account to create. No ads, no third-party analytics or tracking code.</p>
+
+  <h2>Deleting</h2>
+  <p>Clear memory and meeting records in Settings. After you delete Talkwing, its local data is in <code>~/Library/Application Support/Cuecard</code>; you can delete the whole folder. Usage counts on Talkwing Cloud are deleted automatically after 30 days.</p>
+
+  <h2>Changes and contact</h2>
+  <p>When this policy changes, the date on this page changes. Questions: open an issue on <a class="more" href="https://github.com/evanl666/cuecard-app/issues">GitHub</a>.</p>
+</main>
+
+  <footer>
+    <span>© 2026 Talkwing · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    <span><a href="./">Home</a></span>
+  </footer>
+</body>
+</html>
