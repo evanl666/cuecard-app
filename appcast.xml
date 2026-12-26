@@ -6,6 +6,21 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.4.0</title>
+      <pubDate>Fri, 25 Dec 2026 18:10:42 -0800</pubDate>
+      <sparkle:version>0.4.0</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>表达本搬到了 Mac</b>：复盘里值得学的表达会自动放进来。「复盘」窗口左上角点「今日复习」，每天三分钟：空格看意思，← 还不熟，→ 记住了。记住的隔 1、2、4、8… 天再出现，还能看连续复习了几天。</li>
+<li><b>本周战报</b>：同一个位置点「本周战报」，生成一张能发朋友圈或小红书的图：这周开了几场英文会、多少分钟、接住几个问题、学了几个新表达。只有数字和表达，不含会议标题、内容和人名。</li>
+<li><b>网不好时更稳</b>：连 Talkwing 云时如果连接断了或者服务正在重启，会自动再试两次（最多多等一秒左右）。实测在四成请求出错的网络下，回答从 13 个里出来 7 个提高到 12 个。</li>
+<li><b>复盘的要点和待办改成中文</b>：人名、产品名和技术词保留英文，日期按会上说的写（"Friday" 写成周五），不会多加月份或年份。</li>
+<li>「说得更好」和表达卡不变，照旧中英对照。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.4.0/Talkwing.dmg" sparkle:edSignature="Y7zl3nkXAlwHj1Zdjg9HYdCZwEzLlnE+XD3BsEoYvpYNpsvHjX8DQVd0ROpgO/VEIlwLbSUP1ZwgBd+NDqkfAA==" length="79686732" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.3.1</title>
       <pubDate>Fri, 25 Dec 2026 14:52:32 -0800</pubDate>
       <sparkle:version>0.3.1</sparkle:version>
