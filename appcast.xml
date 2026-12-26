@@ -6,6 +6,23 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.6.0</title>
+      <pubDate>Sat, 26 Dec 2026 02:21:37 -0800</pubDate>
+      <sparkle:version>0.6.0</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>不是问句也会帮你接</b>：对方说「两周对我们来说有点长」「看起来有点贵」「说说你是怎么做到零停机的」「听说你要换组了」这类话，以前不弹卡片，现在会给你一句回应。实测这类话的回答率从 62% 提到 100%，不需要回应的话照样不打扰你。</li>
+<li><b>用母语说，变成英文</b>：卡片下面的「我想说…」里用中文（或你的母语）写你想回的话，回车就变成一句地道的英文，数字、日期和条件一个不丢。卡片顶上显示你原来的话，方便核对意思。</li>
+<li><b>读出来</b>：卡片上的 🔊 把这句英文读出来，再点一下停止。读的时候麦克风听到的不会被当成对方的话。</li>
+<li><b>对方请你做事时，卡片给你两个选项</b>：比如「明天能给我个名字吗？」，以前有时只显示「我确认一下再回复你」，现在给出「[好的，明天发你 / 我确认一下再回复你]」，你挑一个说。</li>
+<li><b>设计题、假设题里不再乱插「我得回去确认」</b>：对方让你「假设…」「设计一个…」时，回答里的「我们用…」说的是你设计的系统，会保留下来。真正关于公司的事实（认证、客户、数字）照样要有依据。</li>
+<li><b>没依据的公司说法拦得更全</b>：「We're SOC 2 certified」这类缩写写法，以前会漏过去，现在和「We are…」一样要有依据。</li>
+<li><b>用 Claude 当大脑时回答更快</b>：没选模型时，开会回答默认用 Sonnet，实测第一句从 4.4 秒降到 3.4 秒，准确率不变。学习资料仍用账号默认模型。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.6.0/Talkwing.dmg" sparkle:edSignature="28VqKUkXYDgTRIoBXd5SYPLyBLNu3K0t17lfSMwwkw2dOJ9cw5FnXK1WCdHcsk7UTP1iUENtHVOUvjf2Anm3Dw==" length="80456125" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.5.0</title>
       <pubDate>Sat, 26 Dec 2026 00:37:22 -0800</pubDate>
       <sparkle:version>0.5.0</sparkle:version>
