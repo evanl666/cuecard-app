@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talkwing — live captions in your language, and a line to say when it's your turn</title>
+  <meta name="description" content="Talkwing shows live captions of any English conversation translated into your language, and when someone asks you something, a reply you can say right away. Free for Mac. No API key.">
+  <meta property="og:title" content="Talkwing — the answer is on screen before you panic">
+  <meta property="og:description" content="Live captions translated into your language. When someone asks you a question, a reply you can say out loud.">
+  <meta property="og:image" content="https://evanl666.github.io/cuecard-app/icon-256.png">
+  <link rel="alternate" hreflang="zh-Hans" href="https://evanl666.github.io/cuecard-app/">
+  <link rel="alternate" hreflang="en" href="https://evanl666.github.io/cuecard-app/en/">
+  <link rel="icon" href="../favicon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><img src="../icon-256.png" alt="" width="28" height="28">Talkwing</a>
+    <span class="navr">
+      <a class="lang" href="../" hreflang="zh-Hans" onclick="try{localStorage.setItem('site-lang','zh')}catch(e){}">中文</a>
+      <a class="btn ghost" href="https://github.com/evanl666/cuecard-app/releases/latest/download/Talkwing.dmg">Download</a>
+    </span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="copy">
+        <h1>Someone just asked you<br>a question in English.</h1>
+        <p class="lead">You caught every third word. Talkwing caught all of them: live captions in your own language, and a short reply you can say out loud, built from your notes, your calendar and what you've been working on.</p>
+        <a class="btn primary" href="https://github.com/evanl666/cuecard-app/releases/latest/download/Talkwing.dmg">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.1 1.72-3.12 1.8-3.17-0.98-1.43-2.5-1.63-3.04-1.65-1.29-.13-2.52.76-3.18.76-.66 0-1.67-.74-2.75-.72-1.41.02-2.72.82-3.45 2.09-1.47 2.55-.38 6.32 1.06 8.39.7 1.01 1.53 2.15 2.62 2.11 1.05-.04 1.45-.68 2.72-.68s1.63.68 2.74.66c1.13-.02 1.85-1.03 2.54-2.05.8-1.17 1.13-2.31 1.15-2.37-.03-.01-2.2-.84-2.21-3.37zM14.29 6.42c.58-.7.97-1.68.86-2.65-.83.03-1.84.55-2.44 1.25-.53.62-1 1.61-.88 2.56.93.07 1.88-.47 2.46-1.16z"/></svg>
+          Download for Mac
+        </a>
+        <p class="meta"><span id="version">Version 0.4.0</span> · Free · Apple silicon · macOS 26 or later</p>
+      </div>
+
+      <div class="card" aria-hidden="true">
+        <div class="card-top"><span class="live"></span>Listening · Online call</div>
+        <div class="line"><span class="who">Them</span>What's the timeline for the pilot launch?</div>
+        <div class="line zh">パイロットのリリースはいつ頃ですか？</div>
+        <div class="answer">
+          <div class="label">Say this</div>
+          <p>We're targeting November 20. We moved it by a week for the security review.</p>
+          <div class="src">From: what you said in the Nov 11 call</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Captions in your language</h3>
+        <p>Every line the other side says, live, with a translation into your own language: 18 to choose from, from Chinese, Japanese and Spanish to German, Hindi and Thai. Speech recognition runs on your Mac.</p>
+      </article>
+      <article>
+        <h3>A reply when it's your turn</h3>
+        <p>When a question is aimed at you, a complete, natural answer shows up in about a second. Numbers and dates it doesn't know become blanks for you to fill, never guesses.</p>
+      </article>
+      <article>
+        <h3>Recap after every call</h3>
+        <p>Key points and your to-dos, the things you said rewritten the way a native speaker would say them, and the best phrases turned into review cards.</p>
+      </article>
+      <article>
+        <h3>Gets to know you</h3>
+        <p>Learns what you're busy with from your calendar, reminders, recent documents and commits. Each source is its own switch; turning one off deletes it.</p>
+      </article>
+    </section>
+
+    <section class="pair">
+      <article>
+        <h3>Works the moment you open it</h3>
+        <p>Talkwing Cloud is the default: no API key, no sign-up, a free daily allowance. Or bring your own brain: your Gemini key, GitHub Copilot, Codex, Claude, or a model running on your Mac.</p>
+      </article>
+      <article>
+        <h3>Yours alone</h3>
+        <p>Audio is never saved or uploaded; speech recognition and translation happen on your Mac. Memory stays local, and you can view or wipe it anytime. The floating window stays out of screen shares.<a class="more" href="privacy.html">Privacy policy</a></p>
+      </article>
+    </section>
+
+    <section class="steps">
+      <h2>Three steps</h2>
+      <ol>
+        <li><b>Download</b><span>Open the .dmg</span></li>
+        <li><b>Drag it to Applications</b><span>Updates arrive with one click</span></li>
+        <li><b>Click "Allow" twice</b><span>Microphone and system audio, then try a question before your next call</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Talkwing · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    <span>Python: <code>pip install cuecard</code></span>
+  </footer>
+</body>
+</html>
