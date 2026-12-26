@@ -6,6 +6,20 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.5.0</title>
+      <pubDate>Sat, 26 Dec 2026 00:37:22 -0800</pubDate>
+      <sparkle:version>0.5.0</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>18 种母语</b>：在「设置」里选你的母语，字幕翻译、卡片上的问题要点和复盘都会跟着用它。除了中文，还有日语、韩语、西班牙语、德语、法语、印地语、俄语、越南语等。</li>
+<li><b>界面支持 19 种语言</b>（上面这些加英语）：跟随系统语言，日期也按这种语言显示。</li>
+<li><b>回答更准、更短</b>：对方问具体数字时，不再给出没有依据的数字或进度；记得的资料里缺了这个数字时，会去网上查。从网上查来的回答不再带 [1] 这样的引用标记。</li>
+<li><b>问题要点换成你的母语</b>：以前大脑重新回答时，要点有时会变成英文，现在始终用你的母语。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.5.0/Talkwing.dmg" sparkle:edSignature="GoogNDI1cUfP36EE6Aiwt2YJxSHc+HYtAOPgD2INMmpaNGaVctU3SgN1DbFppPl1xJBw4+Xfh68NExwerTQgDg==" length="80403142" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.4.0</title>
       <pubDate>Fri, 25 Dec 2026 18:10:42 -0800</pubDate>
       <sparkle:version>0.4.0</sparkle:version>
