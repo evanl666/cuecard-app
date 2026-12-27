@@ -6,6 +6,21 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.7.2</title>
+      <pubDate>Sun, 27 Dec 2026 01:12:24 -0800</pubDate>
+      <sparkle:version>0.7.2</sparkle:version>
+      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>对方连着问时不再漏卡片</b>：大脑回得慢（比如 Copilot 要七八秒）、对方问完一个问题又接着问下一个时，前一个问题的回答卡以前会被挤掉、一直不出现；现在回答好了照样出来。</li>
+<li><b>「请问」「你好」「对了」「Disculpa」「Entschuldigung」这类开头不再被当成人名</b>：以前这些问题会被当成问别人的，不出卡片。</li>
+<li><b>换会议语言不会再改掉你的母语</b>：以前日语母语的人选一次日语会议再换回英文，母语会变成中文。正在开的会也不受下一场设置的影响。</li>
+<li><b>中文、日语、韩语会议的复盘可以随时重新生成</b>：以前把会议语言换回英文后，点「重新生成」会提示「说的话太少」。会后学习也按这场会自己的语言来。</li>
+<li><b>Talkwing 云的设备编号失效后自动换新</b>：以前要手动处理，之后一直用不了云端。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.7.2/Talkwing.dmg" sparkle:edSignature="3/QKvWgDAb2/NcQN7b10VQkeSCNrKwFzZTQ7MMZqjfy2/BoEzMM2vq0/1cmNzG9iqvVpdKLy57vgVBH5TIdUBg==" length="80527170" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.7.1</title>
       <pubDate>Sat, 26 Dec 2026 22:53:51 -0800</pubDate>
       <sparkle:version>0.7.1</sparkle:version>
