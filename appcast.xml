@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.7.1</title>
+      <pubDate>Sat, 26 Dec 2026 22:53:51 -0800</pubDate>
+      <sparkle:version>0.7.1</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>不再弹出空卡片</b>：关掉「只显示确认后的字幕」时，听起来像问题的话会先弹出一张「生成中…」的空卡片，最后不需要回答又消失。现在卡片有回答时才出现，该出的照样出。</li>
+<li><b>英文等界面里，不同的人显示为 Speaker 1、Speaker 2</b>（以前是 Other 1），西班牙语、葡萄牙语、荷兰语、印尼语的说法也改得更自然。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.7.1/Talkwing.dmg" sparkle:edSignature="ORQy4j0RX7ZGFpRYhxqibungdHY7goB8KqEN+HPe0QZwLemPfO1PPlaYbtgfQxc729mf8RY1UPRcPxVF/RyADg==" length="80565879" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.7.0</title>
       <pubDate>Sat, 26 Dec 2026 20:01:31 -0800</pubDate>
       <sparkle:version>0.7.0</sparkle:version>
