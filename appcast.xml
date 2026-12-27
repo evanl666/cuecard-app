@@ -6,6 +6,20 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.6.1</title>
+      <pubDate>Sat, 26 Dec 2026 16:17:33 -0800</pubDate>
+      <sparkle:version>0.6.1</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>更少出现「我确认一下」</b>：你的资料里明明有答案（比如「迁移大约 6 周、每月 3,200 美元」「最早 19 号能发布」），以前有时会被错换成「我确认一下再回复你」，现在照资料回答。</li>
+<li><b>对方请你发个东西时直接答应</b>：「把报价单发我」→「好的，会后发你」，不再变成「我确认一下」。</li>
+<li><b>少打扰</b>：「提个醒，下周有钓鱼邮件演练」「我们很喜欢这个演示」这类话不再弹卡片。</li>
+<li><b>用母语说、出英文</b>：数字写成阿拉伯数字（80%、$50,000），照着读更顺。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.6.1/Talkwing.dmg" sparkle:edSignature="hos5UPa5ITK1jZDZQAfKsNWKk2bSr2n8KERzN3yCoFK8P5AIDL2uxVoe6bG9NHwpz8e1y08DkHhVbvzupalaAA==" length="80457090" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.6.0</title>
       <pubDate>Sat, 26 Dec 2026 02:21:37 -0800</pubDate>
       <sparkle:version>0.6.0</sparkle:version>
