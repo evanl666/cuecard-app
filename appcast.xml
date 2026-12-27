@@ -6,6 +6,21 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.6.2</title>
+      <pubDate>Sat, 26 Dec 2026 17:10:12 -0800</pubDate>
+      <sparkle:version>0.6.2</sparkle:version>
+      <sparkle:shortVersionString>0.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>不替你说「不是」</b>：对方说「听说你要换组了」，以前可能直接回「No, …」，现在没有依据就不替你否认。对方改口（「25 号？不对，是 20 号」）时，回答也不再先说「No」。</li>
+<li><b>不替你默认有什么</b>：对方问「你们有 SOC 2 吗？」，以前可能回「我把我们的 SOC 2 报告发你」，等于替你说有；现在只有对方开口要的东西才会直接答应发。「我 10 点有空」这种时间也要有依据。</li>
+<li><b>对方嫌贵、担心合同时</b>：资料里没有价格和条款，就不乱许诺，先认同，再问一句对方希望怎样。</li>
+<li><b>资料里有答案的回答后面，不再多一句「我得回去确认」</b>。</li>
+<li><b>「你想说」的卡片重新生成</b>时，仍然按你的原话来写。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.6.2/Talkwing.dmg" sparkle:edSignature="fBHWcHPQ1EgVufVXU+LuL9GvpIjujsDr2H4QBBTJIVVQ8ralGtOIr0fW/D+pLnXXpi2kNDNLJNk+mWCqlIgeCw==" length="80461222" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.6.1</title>
       <pubDate>Sat, 26 Dec 2026 16:17:33 -0800</pubDate>
       <sparkle:version>0.6.1</sparkle:version>
