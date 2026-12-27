@@ -6,6 +6,21 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.7.0</title>
+      <pubDate>Sat, 26 Dec 2026 20:01:31 -0800</pubDate>
+      <sparkle:version>0.7.0</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>不只英文会议</b>：开会的语言可以选英文、中文（普通话）、日语、西班牙语、法语、德语、韩语、葡萄牙语。字幕、建议回答、「我想说」、读出来、复盘和表达本都跟着这门语言走。在 设置 › 开会说 里选，下一场会议生效。</li>
+<li><b>母语可以选英文</b>：以英文为母语的人，在中文、日语等会议上也能用：字幕翻成英文，复盘用英文写。母语不会和开会的语言相同。</li>
+<li><b>别的语言也守同样的规矩</b>：资料里没有的进度、日期、数字不替你说，「我确认一下」这种拖延的话不给；对方担心时先认同，再给一个空让你填或问一句。</li>
+<li><b>读出来、表达复习用对应语言的声音</b>：日语会议用日语声音读，表达本里每条表达按它的语言读。</li>
+<li>你的笔记是英文、会议是别的语言时，也能用上笔记里的内容。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.7.0/Talkwing.dmg" sparkle:edSignature="3VUR68otEIAQxOIESi9a3dDd1bV2+NpOVE/WdMaqZPb4QoMnLBcmkfqO2Kk5K5tcqlkvXiC86QTNhDEnkC70Bw==" length="80559636" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.6.2</title>
       <pubDate>Sat, 26 Dec 2026 17:10:12 -0800</pubDate>
       <sparkle:version>0.6.2</sparkle:version>
