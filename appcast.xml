@@ -6,6 +6,19 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.8.0</title>
+      <pubDate>Mon, 28 Dec 2026 02:27:31 -0800</pubDate>
+      <sparkle:version>0.8.0</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>✨ 更地道</b>：复盘的完整记录里，你说的每一句下面都可以点「更地道」，得到同一个意思更自然、正确的说法，改动的词高亮，可以朗读、加入表达本；「检查我说的 N 句」一次看完。用的是 Mac 上的 Apple Intelligence，免费、不联网、不上传。英文、中文、韩语、西班牙语、德语会议可用（日语、葡萄牙语、法语暂不提供：实测不够准）。</li>
+<li><b>完整记录更清楚</b>：按对话排，对方在左、你在右，换人时标出是谁。</li>
+<li><b>Talkwing 云暂时用不了时</b>，回答卡和「我想说」改用 Mac 上的 Apple Intelligence 来写，不会空着。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.8.0/Talkwing.dmg" sparkle:edSignature="Mc4bb920B78gW4oLokdSpCjL3rZWE8+kZ+tM0mPLg+0fsX3lsQDgLVfDnTqEGTS7o1JRjlVrW2VfqkK29sv2Aw==" length="80676932" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.7.2</title>
       <pubDate>Sun, 27 Dec 2026 01:12:24 -0800</pubDate>
       <sparkle:version>0.7.2</sparkle:version>
