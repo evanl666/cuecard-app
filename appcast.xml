@@ -6,6 +6,23 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.9.1</title>
+      <pubDate>Tue, 29 Dec 2026 11:38:47 -0800</pubDate>
+      <sparkle:version>0.9.1</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>少弹没必要的卡片</b>：对方说的是陈述句、只是句子里带了问句词（比如 "When we launched, it went fine."），不再当成问题弹卡片。</li>
+<li><b>回答卡更干净</b>：模型偶尔多写的引号、重复的回答、混进来的别的语言，都会去掉。</li>
+<li><b>「强制回答」更靠得住</b>：回答出错的卡片，点一下会重新回答；答的是这场会对方刚说的那句，不会再答上一场会的话，也不会答自己刚读出来的回声；一个问题分两段说完，也按整句来答；会中换了模式也记得刚才说的。</li>
+<li><b>暂停后结束，下一场会能正常听</b>：以前会一开始就是暂停，什么都听不到。</li>
+<li><b>复盘写到一半退出 Talkwing，下次可以重新生成</b>：以前一直显示「正在整理…」，按钮也点不了。</li>
+<li><b>读出来更稳</b>：网上查到的回答接在「稍等」那句后面读时，停止按钮和打断都正常。</li>
+<li>不再需要的网上查询会马上停掉；引擎重启后按钮不再一直转圈；回答末尾不再闪出半个标签。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.9.1/Talkwing.dmg" sparkle:edSignature="J5eaLRQvXUsQ953TG0/PBGWc+HCJieqKtTsEWynCYvxbVxnKKcw+yO8ME20kmzfsktLSQl4z4eZykTneoqJvBA==" length="182983817" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.9.0</title>
       <pubDate>Mon, 28 Dec 2026 22:34:24 -0800</pubDate>
       <sparkle:version>0.9.0</sparkle:version>
