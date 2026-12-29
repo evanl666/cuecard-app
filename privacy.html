@@ -21,7 +21,7 @@
 
 <main class="doc">
   <h1>隐私政策</h1>
-  <p class="updated">更新于 2026 年 12 月 25 日</p>
+  <p class="updated">更新于 2026 年 12 月 28 日</p>
 
   <p>Talkwing 尽量把数据留在你的 Mac 上。下面说清楚什么留在本机、什么会离开、去了哪里。</p>
 
@@ -38,12 +38,20 @@
   <p>有人问你问题、需要生成建议回答时，Talkwing 会把这几样文字发给你选的「大脑」：最近几句对话的字幕、和问题有关的几条记忆，以及你填写的姓名和职责。会议结束后整理学习内容时也一样。不会发送声音。</p>
   <table>
     <tr><th>你选的大脑</th><th>文字发到哪里</th></tr>
-    <tr><td>Talkwing 云（默认）</td><td>经我们的服务器转发给 Google Gemini API。我们的服务器不保存、不记录这些文字。</td></tr>
+    <tr><td>Talkwing 云（默认）</td><td>经我们的服务器转发给 OpenAI API（GPT 模型）。我们的服务器不保存、不记录这些文字。OpenAI 按它的 <a class="more" href="https://platform.openai.com/docs/guides/your-data">API 数据政策</a>处理：不用来训练模型，为防滥用最多保留 30 天。</td></tr>
     <tr><td>你自己的 Gemini Key</td><td>直接发给 Google，适用你和 Google 之间的条款。</td></tr>
     <tr><td>GitHub Copilot、Codex、Claude</td><td>通过你自己的账号发给对应的服务，适用你和它们之间的条款。</td></tr>
     <tr><td>本地模型</td><td>不离开你的 Mac。</td></tr>
   </table>
-  <p>只有在 Mac 上没有本机翻译语言包时，才会把要翻译的那一句发给大脑。打开联网搜索时，搜索用的问题会发给搜索服务。</p>
+  <p>只有在 Mac 上没有本机翻译语言包时，才会把要翻译的那一句发给大脑。打开联网搜索时，搜索用的问题会发给搜索服务（用 Talkwing 云时是 OpenAI 的网页搜索）。</p>
+
+  <h2>iPhone 版</h2>
+  <ul>
+    <li><b>先问你</b>：第一次打开时会告诉你文字会发给 OpenAI，你同意后才会发送；也可以选「只用手机上的 AI」。随时可以在「我 › Talkwing 云」里打开或关上。</li>
+    <li><b>打开 Talkwing 云时</b>：生成回答、复盘、会前彩排时，把最近几句字幕、你填的姓名职责和「关于我」发给 Talkwing 云，由 OpenAI 生成。不发送声音。</li>
+    <li><b>关上时</b>：回答卡由手机上的 Apple Intelligence 生成（支持的机型），不联网；复盘需要打开 Talkwing 云。</li>
+    <li><b>一直留在手机上的</b>：语音识别（iOS 自带识别，或下载到手机上的精准字幕模型）、声纹、端上翻译、「✨ 更地道」（Apple Intelligence）。精准字幕和声纹模型从 Hugging Face、GitHub 下载，下载时不发送你的任何内容。</li>
+  </ul>
 
   <h2>Talkwing 云保存什么</h2>
   <ul>
