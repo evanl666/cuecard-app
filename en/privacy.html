@@ -21,7 +21,7 @@
 
 <main class="doc">
   <h1>Privacy policy</h1>
-  <p class="updated">Updated December 25, 2026</p>
+  <p class="updated">Updated December 28, 2026</p>
 
   <p>Talkwing keeps as much as it can on your device. Here is what stays, what leaves, and where it goes. If this page and the Chinese version differ, the Chinese version applies.</p>
 
@@ -38,12 +38,20 @@
   <p>When someone asks you a question and Talkwing writes a suggested reply, it sends this text to the "brain" you picked: the captions of the last few lines, a few memory items related to the question, and the name and role you entered. The same happens when it prepares a recap after a meeting. Audio is never sent.</p>
   <table>
     <tr><th>Your brain</th><th>Where the text goes</th></tr>
-    <tr><td>Talkwing Cloud (default)</td><td>Through our server to the Google Gemini API. Our server does not store or log this text.</td></tr>
+    <tr><td>Talkwing Cloud (default)</td><td>Through our server to the OpenAI API (GPT models). Our server does not store or log this text. OpenAI handles it under its <a class="more" href="https://platform.openai.com/docs/guides/your-data">API data policy</a>: not used to train models, kept at most 30 days for abuse monitoring.</td></tr>
     <tr><td>Your own Gemini key</td><td>Straight to Google, under the terms between you and Google.</td></tr>
     <tr><td>GitHub Copilot, Codex, Claude</td><td>To that service through your own account, under your terms with them.</td></tr>
     <tr><td>Local model</td><td>Never leaves your Mac.</td></tr>
   </table>
-  <p>A line is sent to the brain for translation only when your device has no on-device language pack for it. With web search on, the search question goes to the search service.</p>
+  <p>A line is sent to the brain for translation only when your device has no on-device language pack for it. With web search on, the search question goes to the search service (OpenAI's web search with Talkwing Cloud).</p>
+
+  <h2>On iPhone</h2>
+  <ul>
+    <li><b>Asked first</b>: the first time you open the app, it tells you text goes to OpenAI and sends nothing until you agree; you can choose "use only the AI on my phone" instead. Turn it on or off any time in Me › Talkwing Cloud.</li>
+    <li><b>With Talkwing Cloud on</b>: for replies, recaps and rehearsals it sends the last few caption lines, the name, role and "About me" you entered to Talkwing Cloud, and OpenAI writes them. Audio is never sent.</li>
+    <li><b>With it off</b>: reply cards come from Apple Intelligence on the phone (on supported models), offline; recaps need Talkwing Cloud on.</li>
+    <li><b>Always on the phone</b>: speech recognition (iOS's own, or the accurate-caption models downloaded to the phone), the voiceprint, on-device translation, and "✨ Better wording" (Apple Intelligence). The caption and voiceprint models are downloaded from Hugging Face and GitHub; nothing of yours is sent when they download.</li>
+  </ul>
 
   <h2>What Talkwing Cloud keeps</h2>
   <ul>
