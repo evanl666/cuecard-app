@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.9.2</title>
+      <pubDate>Tue, 29 Dec 2026 12:56:22 -0800</pubDate>
+      <sparkle:version>0.9.2</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>✨ 更地道改成整句的说法</b>：以前只改几个词，句子整体不对也照样留着；现在给的是母语者开会时会怎么说这句话，下面小字是「只改错的话」，改动的词高亮。读出来、加入表达本、「再说一次」都用整句的说法。每个说法都会再检查一遍意思没变，数字、否定、人名都不能变。</li>
+<li>用真实学习者的句子测过（英、中、韩、西、德各 65 句，三个模型打分）：完全改对的从 39% 到 48%，改错的仍在 7% 左右。中文会议的检查改成用中文问。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.9.2/Talkwing.dmg" sparkle:edSignature="Zvad5sDRRz/THcZ/qgmCo3SimxZKVGzh/QuhKRSYS5jS26GFKemHeqBG58ug1wR17LDzmj+MjbLgVlGI1tg9Bw==" length="182963036" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.9.1</title>
       <pubDate>Tue, 29 Dec 2026 11:38:47 -0800</pubDate>
       <sparkle:version>0.9.1</sparkle:version>
