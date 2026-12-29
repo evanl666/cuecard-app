@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.8.2</title>
+      <pubDate>Mon, 28 Dec 2026 20:45:25 -0800</pubDate>
+      <sparkle:version>0.8.2</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>新图标</b>：小鸡 Buddy 趴在你的回答上，以后它就是 Talkwing 的吉祥物。</li>
+<li><b>写清楚 Talkwing 云用的是 OpenAI</b>：引导和设置里说明，回答和复盘时相关文字（不是录音）经 Talkwing 云发给 OpenAI 生成，不保存。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.8.2/Talkwing.dmg" sparkle:edSignature="NqCnhkBwuCPE7eaFVHKLj14DQXB9B/krPNUVrApLRoiIQ6DHtkGTp39FvrHUe9w2QsIY0JbnLNOJy4M3DsO1Aw==" length="80540059" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.8.1</title>
       <pubDate>Mon, 28 Dec 2026 17:53:53 -0800</pubDate>
       <sparkle:version>0.8.1</sparkle:version>
