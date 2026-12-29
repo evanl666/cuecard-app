@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.8.1</title>
+      <pubDate>Mon, 28 Dec 2026 17:53:53 -0800</pubDate>
+      <sparkle:version>0.8.1</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>界面跟着你的母语走</b>：在设置里选了母语，Talkwing 的界面就换成母语，马上生效，不用重开。Mac 系统语言里本来就有的母语也会自动用上；只是猜出来的母语不会改界面。</li>
+<li><b>✨ 更地道的文字更短</b>：「已经很地道」「没有更好的说法」「在想…」。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.8.1/Talkwing.dmg" sparkle:edSignature="ofKVWI2OliIb5Oqf+Y4KXsfX7aEjhNAbG8RbbVTOmexhhB63gKiPIzI8TARpGHYMt8QTEiwBA+u4ywNECR/jDw==" length="80693767" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.8.0</title>
       <pubDate>Mon, 28 Dec 2026 02:27:31 -0800</pubDate>
       <sparkle:version>0.8.0</sparkle:version>
