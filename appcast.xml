@@ -6,6 +6,18 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.9.0</title>
+      <pubDate>Mon, 28 Dec 2026 22:34:24 -0800</pubDate>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>被问到要表态时，你来选立场</b>：对方问「你觉得下周要不要放到 50%？」这类要你拿主意的问题，回答卡给出一个回答，下面有「赞成 / 不赞成 / 再看看」三个按钮，点一下换成那个立场的说法，读出来也读你选的那句。AI 不再替你决定你同不同意。要你答应具体事情的（「这个你能接吗？」）照旧给「可以… / 不行…」两个选项。</li>
+<li><b>回答还没出来时，先给你一句能说的</b>：网慢、问题长，回答卡还没出字时，卡上先显示「先说这句」，比如 "Good question. Let me think about that for a second."，用会议的语言。问你看法时是「我想一下」那种，别的问题是「稍等」那种，不替你说任何内容。点「帮我接」时马上出现，回答一到就换掉。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.9.0/Talkwing.dmg" sparkle:edSignature="b9SFU9Qn3L/FKwyovcGehuqVHFssq/levuCQD+vAVrWZ3FBkGt3Vg8TAbAW5xNk0hg5RH44xnLAAOcvk1j/eDg==" length="182746442" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.8.2</title>
       <pubDate>Mon, 28 Dec 2026 20:45:25 -0800</pubDate>
       <sparkle:version>0.8.2</sparkle:version>
