@@ -6,6 +6,21 @@
     <description>Cuecard for Mac: updates</description>
     <language>zh-CN</language>
     <item>
+      <title>Talkwing 0.9.3</title>
+      <pubDate>Tue, 29 Dec 2026 16:50:49 -0800</pubDate>
+      <sparkle:version>0.9.3</sparkle:version>
+      <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li><b>字幕可以调大、开高对比度</b>：设置里有 4 档字幕大小和「高对比度」，右键一段字幕也能改；系统打开「增强对比度」时自动开。高对比度下每段字都更粗更清楚，你说的话也不再变淡。</li>
+<li><b>复制字幕</b>：右键一段字幕，可以复制这段，或复制全部字幕（带谁说的和翻译）。</li>
+<li><b>回答更像人说的话</b>：更口语，不再有分号、破折号和 "Absolutely"、"Great question" 这类 AI 腔。测过：事实准确和替你站对立场都和以前一样。</li>
+<li><b>线上会议说清楚怎么分人</b>：对方的声音直接来自电脑，你的来自麦克风，不会混；线下会议和免提电话才用声纹。</li>
+<li>面板里提示一次「更准的识别」：下载 2.5 GB 的本机模型，口音重的英文字幕错得更少。</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/evanl666/cuecard-app/releases/download/v0.9.3/Talkwing.dmg" sparkle:edSignature="8Th7H78PJTTjsJgx8UylwLLHKXxr8DjBtk9UsRLlWbkU+xghnyfdEuXTQJgyiYxRD2KVAuqZQJIxNb6H14EgDw==" length="183050114" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Talkwing 0.9.2</title>
       <pubDate>Tue, 29 Dec 2026 12:56:22 -0800</pubDate>
       <sparkle:version>0.9.2</sparkle:version>
